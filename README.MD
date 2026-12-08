@@ -1,3 +1,7 @@
+VERCEL:
+https://208-api-deployment-zeta.vercel.app/
+![alt text](image-14.png)
+
 POST UNTUK REGISTER:
 ![alt text](image-8.png)
 
